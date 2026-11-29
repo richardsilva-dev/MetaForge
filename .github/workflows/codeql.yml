@@ -27,10 +27,10 @@ jobs:
         language: [python, c-cpp]
     steps:
       - uses: actions/checkout@v4
-      - uses: github/codeql-action/init@v3
+      - uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.language == 'c-cpp' && 'manual' || 'none' }}
       - if: matrix.language == 'c-cpp'
         run: mkdir -p .codeql && cc -std=c11 -g -O0 -Wall -Wextra -Werror -c backends/c/main.c -o .codeql/metaforge-c-backend.o
-      - uses: github/codeql-action/analyze@v3
+      - uses: github/codeql-action/analyze@v4
