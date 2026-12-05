@@ -184,3 +184,15 @@ The planned language-neutral and project-refactoring architecture is specified i
 - **V0.9:** language-neutral candidate contracts and compiler-backed generated-source evaluation for explicitly supported toolchains.
 - **V0.10 foundation:** bounded project snapshots and hash-preconditioned PatchSets applied only to new disposable copies. Agent integration and isolated project build/test orchestration are still pending.
 - **V1.0:** multi-file refactoring and architecture optimization with isolated worktrees, project-specific test plans, dependency/build controls, secret scanning, and evidence-based acceptance gates.
+
+## AI-assisted development and project status
+
+**Development disclosure:** MetaForge was produced through an AI-driven development process. The implementation and much of the technical documentation were generated and iteratively refined with AI systems; the repository owner did not independently write the entire codebase. The owner's role was to define the intended product, provide requirements and constraints, direct the work through prompts, review proposed changes, run or request validation, and decide which results to retain. This repository should therefore be read as an AI-assisted engineering experiment, not as evidence that its owner independently implemented every subsystem.
+
+The workflow used structured, iterative instructions rather than a single broad request. Tasks were broken into bounded changes; prompts supplied repository context, desired behavior, architectural boundaries, security requirements, acceptance criteria, and expected tests. Outputs were reviewed against those constraints, then revised when tests, static checks, sandbox checks, or documentation reviews exposed problems. For MetaForge, this included explicit restrictions around untrusted model output, independent correctness checks, rootless-container execution, bounded resources, reproducible experiments, and careful separation between implemented capabilities and future design goals.
+
+The exact verbatim prompt history was not preserved as a complete, auditable transcript. The description above documents the process and types of instructions used; it is not a claim that the original prompts can be reproduced word for word. The AI-generated code and documentation still require independent review by anyone who intends to rely on or extend them.
+
+**Status:** MetaForge is an unfinished experimental project and is not being actively completed at this time. Some foundations and workflows are implemented, but the broader vision described in the roadmap is not complete. Benchmark results are exploratory and do not establish general performance improvements or production readiness.
+
+**Contributions:** The repository is public under the existing MIT License. Anyone interested may inspect, fork, adapt, or continue the work under that license, subject to its terms and any third-party component licenses. Contributions and independent validation are welcome.
